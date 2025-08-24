@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios | LexNova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body data-page="servicios">
+  <header class="site-header glassy">
+    <div class="container flex between center-v">
+      <a href="../index.html" class="brand"><span class="logo-icon">⚖️</span><span class="brand-text">LexNova</span></a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="servicios.html" class="active">Servicios</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="auth-cta">
+        <a href="login.html" class="btn btn-outline small">Ingresar</a>
+        <a href="register.html" class="btn btn-primary small">Crear cuenta</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero small">
+    <div class="container">
+      <h1>Servicios Jurídicos</h1>
+      <p class="lead">Soluciones legales integrales adaptadas a la complejidad de cada caso.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="service-categories">
+        <aside class="filters">
+          <h3>Categorías</h3>
+          <ul id="serviceFilters">
+            <li><button class="filter-btn active" data-filter="all">Todos</button></li>
+            <li><button class="filter-btn" data-filter="corporativo">Corporativo</button></li>
+            <li><button class="filter-btn" data-filter="civil">Civil</button></li>
+            <li><button class="filter-btn" data-filter="penal">Penal</button></li>
+            <li><button class="filter-btn" data-filter="laboral">Laboral</button></li>
+            <li><button class="filter-btn" data-filter="ip">Prop. Intelectual</button></li>
+            <li><button class="filter-btn" data-filter="adr">Mediación & Arbitraje</button></li>
+          </ul>
+        </aside>
+        <div class="services-grid" id="servicesGrid">
+          <!-- Generado dinámicamente -->
+        </div>
+        <!-- Modal para detalles -->
+        <div id="serviceModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+          <div class="modal-backdrop" data-close-modal></div>
+          <div class="modal-dialog" role="document">
+            <button class="modal-close" aria-label="Cerrar" data-close-modal>×</button>
+            <div class="modal-header">
+              <span class="tag" id="serviceModalTag"></span>
+              <h2 id="serviceModalTitle"></h2>
+            </div>
+            <div class="modal-body">
+              <p class="service-lead" id="serviceModalLead"></p>
+              <div id="serviceModalContent"></div>
+              <ul class="service-highlights" id="serviceModalHighlights"></ul>
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-outline small" data-close-modal>Cerrar</button>
+              <a href="../pages/contacto.html" class="btn btn-primary small">Solicitar asesoría</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg">
+    <div class="container">
+      <h2>Metodología</h2>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><h3>Diagnóstico</h3><p>Análisis profundo de contexto, riesgos y oportunidades.</p></div>
+        <div class="step"><span class="n">2</span><h3>Estrategia</h3><p>Definición de ruta jurídica óptima y escenarios alternativos.</p></div>
+        <div class="step"><span class="n">3</span><h3>Ejecución</h3><p>Implementación rigurosa y seguimiento transparente.</p></div>
+        <div class="step"><span class="n">4</span><h3>Optimización</h3><p>Ajustes y prevención para reducir futuras contingencias.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer minimal">
+    <div class="container flex between center-v">
+      <p>© <span id="year"></span> LexNova</p>
+      <p class="legal-links"><a href="#">Privacidad</a> · <a href="#">Términos</a></p>
+    </div>
+  </footer>
+  <script src="../js/app.js"></script>
+</body>
+</html>
